@@ -1,0 +1,12 @@
+/* styles.css */
+:root {
+    --a-color: #6E141A;
+    --b-color: #CAAE6F;
+    --c-color: #0F0F0F;
+    --d-color: #393939;
+    --e-color: #ffffff;
+    --f-color: #a4a4a4;
+    --g-color: #000000;
+    --l-bg: url('../img/left.png');
+    --r-bg: url('../img/right.jpg');
+  }
